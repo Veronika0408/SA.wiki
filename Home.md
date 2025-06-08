@@ -48,7 +48,7 @@ N	Команда	Описание
 3	UPDATE	Модифицирует записи
 4	DELETE	Удаляет записи
 
-Data Query Language (DQL).
+Data Query Language (DQL).vhhhhjvgvgvhv
 1 WHERE
 2 GROUP BY
 3 HAVING 
